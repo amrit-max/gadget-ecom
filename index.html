@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeonTech | Future Gadgets</title>
+    <meta name="description" content="Premium futuristic gadgets store.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Material Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <span class="material-icons-round logo-icon">bolt</span>
+            NEON<span class="highlight">TECH</span>
+        </div>
+        <div class="nav-search">
+            <span class="material-icons-round">search</span>
+            <input type="text" id="search-input" placeholder="Search products...">
+        </div>
+        <div class="nav-actions">
+            <div class="cart-btn" id="cart-btn">
+                <span class="material-icons-round">shopping_cart</span>
+                <span class="cart-badge" id="cart-badge">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Upgrade Your <br><span class="gradient-text">Reality</span></h1>
+            <p>Experience the next generation of tech. Premium gadgets for the modern visionary.</p>
+            <a href="#products" class="cta-button">Shop Now</a>
+        </div>
+        <div class="hero-bg"></div>
+    </header>
+
+    <!-- Featured Products Section -->
+    <section class="featured-section">
+        <div class="section-header">
+            <h2>Featured <span class="highlight">Products</span></h2>
+            <div class="line"></div>
+        </div>
+        <div class="featured-grid" id="featured-grid">
+            <!-- Featured products will be injected here by JS -->
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories-section">
+        <div class="section-header">
+            <h2>Shop by <span class="highlight">Category</span></h2>
+            <div class="line"></div>
+        </div>
+        <div class="categories-container">
+            <button class="category-btn active" data-category="all">
+                <span class="material-icons-round">apps</span>
+                <span>All Products</span>
+            </button>
+            <button class="category-btn" data-category="audio">
+                <span class="material-icons-round">headphones</span>
+                <span>Audio</span>
+            </button>
+            <button class="category-btn" data-category="wearables">
+                <span class="material-icons-round">watch</span>
+                <span>Wearables</span>
+            </button>
+            <button class="category-btn" data-category="vr">
+                <span class="material-icons-round">view_in_ar</span>
+                <span>VR/AR</span>
+            </button>
+            <button class="category-btn" data-category="camera">
+                <span class="material-icons-round">camera_alt</span>
+                <span>Cameras</span>
+            </button>
+            <button class="category-btn" data-category="accessories">
+                <span class="material-icons-round">keyboard</span>
+                <span>Accessories</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" id="products">
+        <div class="section-header">
+            <h2>All <span class="highlight">Products</span></h2>
+            <div class="line"></div>
+        </div>
+
+        <div class="products-grid" id="products-grid">
+            <!-- Products will be injected here by JS -->
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="newsletter-content">
+            <h2>Stay <span class="highlight">Connected</span></h2>
+            <p>Get the latest tech updates and exclusive deals delivered to your inbox.</p>
+            <form class="newsletter-form" id="newsletter-form">
+                <input type="email" id="newsletter-email" placeholder="Enter your email" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Feedback Section -->
+    <section class="feedback-section" id="feedback">
+        <div class="section-header">
+            <h2>Share Your <span class="highlight">Feedback</span></h2>
+            <div class="line"></div>
+        </div>
+        <div class="feedback-container">
+            <form class="feedback-form" id="feedback-form" novalidate>
+                <div class="form-row">
+                    <div class="form-control">
+                        <label for="feedback-name">Name <span class="req">*</span></label>
+                        <input type="text" id="feedback-name" name="name" placeholder="Enter your name">
+                        <div class="error-message" id="feedback-name-error"></div>
+                    </div>
+                    <div class="form-control">
+                        <label for="feedback-email">Email <span class="req">*</span></label>
+                        <input type="email" id="feedback-email" name="email" placeholder="Enter your email">
+                        <div class="error-message" id="feedback-email-error"></div>
+                    </div>
+                </div>
+
+                <div class="form-control">
+                    <label for="feedback-mobile">Mobile Number <span class="opt">(optional)</span></label>
+                    <input type="tel" id="feedback-mobile" name="mobile" inputmode="numeric" placeholder="10-digit mobile number">
+                    <div class="error-message" id="feedback-mobile-error"></div>
+                </div>
+
+                <div class="form-control">
+                    <label for="feedback-message">Feedback Message <span class="req">*</span></label>
+                    <textarea id="feedback-message" name="message" rows="5" placeholder="Write your feedback..."></textarea>
+                    <div class="error-message" id="feedback-message-error"></div>
+                </div>
+
+                <button type="submit" class="feedback-submit-btn">Submit Feedback</button>
+                <p class="form-note"><span class="req">*</span> Required fields</p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">NEON<span class="highlight">TECH</span></div>
+                    <p>Experience the next generation of tech. Premium gadgets for the modern visionary.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><span class="material-icons-round">facebook</span></a>
+                        <a href="#" class="social-link"><span class="material-icons-round">twitter</span></a>
+                        <a href="#" class="social-link"><span class="material-icons-round">instagram</span></a>
+                        <a href="#" class="social-link"><span class="material-icons-round">youtube</span></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#feedback">Feedback</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#shipping">Shipping Info</a></li>
+                        <li><a href="#returns">Returns</a></li>
+                        <li><a href="#warranty">Warranty</a></li>
+                        <li><a href="#support">Customer Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><span class="material-icons-round">email</span> support@neontech.com</li>
+                        <li><span class="material-icons-round">phone</span> +1 (555) 123-4567</li>
+                        <li><span class="material-icons-round">location_on</span> 123 Tech Street, Cyber City</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 NeonTech Systems. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal-overlay" id="cart-modal-overlay">
+        <div class="cart-modal">
+            <div class="cart-header">
+                <h3>Your Cart (<span id="cart-count-header">0</span>)</h3>
+                <button class="close-btn" id="close-cart">
+                    <span class="material-icons-round">close</span>
+                </button>
+            </div>
+
+            <div class="cart-items" id="cart-items">
+                <!-- Cart items or empty state -->
+                <div class="empty-cart-msg">Your cart is empty.</div>
+            </div>
+
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total</span>
+                    <span class="total-price" id="cart-total">$0.00</span>
+                </div>
+                <button class="checkout-btn" id="checkout-btn">
+                    Place Order <span class="material-icons-round">arrow_forward</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Details Modal -->
+    <div class="product-modal-overlay" id="product-modal-overlay">
+        <div class="product-modal">
+            <button class="close-btn" id="close-product-modal">
+                <span class="material-icons-round">close</span>
+            </button>
+            <div class="product-modal-content" id="product-modal-content">
+                <!-- Product details will be injected here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">Order placed successfully!</div>
+
+    <!-- Firebase SDKs (Compat version for simple file:// usage) -->
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
+
+    <!-- Main Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
